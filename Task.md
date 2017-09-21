@@ -19,6 +19,6 @@ git clone https://github.com/rakchaev/node-school-wallet-app
 
 ## Полезные ссыллки:
 
-Работа с файловой системой в Node.JS: https://nodejs.org/api/fs.html
-Express: http://expressjs.com/ru/4x/api.html
-REST сервисы: https://ru.wikipedia.org/wiki/REST
+* Работа с файловой системой в Node.JS: https://nodejs.org/api/fs.html
+* Express: http://expressjs.com/ru/4x/api.html
+* REST сервисы: https://ru.wikipedia.org/wiki/REST
