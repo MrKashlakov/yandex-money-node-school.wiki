@@ -16,3 +16,9 @@ git clone https://github.com/rakchaev/node-school-wallet-app
     * Получение всех карт из хранилища - GET /cards - должен возвращать список карт из хранилища
     * Добавление карты в хранилище - POST /cards - должен возвращать добавленную карту, если данные карты не валидны должен вернуть `400 Bad request`
     * Удаление карты из хранилища - DELETE /cards/{id} - должен возвращать 200 в случае успешного удаления, если карта с переданным идентификатором не найдена, должен вернуть `404 Card not found`
+
+## Полезные ссыллки:
+
+Работа с файловой системой в Node.JS: https://nodejs.org/api/fs.html
+Express: http://expressjs.com/ru/4x/api.html
+REST сервисы: https://ru.wikipedia.org/wiki/REST
